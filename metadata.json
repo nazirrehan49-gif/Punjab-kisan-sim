@@ -1,0 +1,6 @@
+{
+  "name": "Pakistani Heavy Tractor Rig",
+  "description": "Interactive 3D showcase and mechanical configurator for an ornate Pakistani heavy tractor and tandem dump trolley rig.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
